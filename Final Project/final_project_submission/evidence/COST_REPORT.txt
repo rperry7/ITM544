@@ -1,0 +1,8 @@
+Weather Advisor stack estimated running hours: 0.715
+Assumed hourly stack cost (USD): 0.07
+Estimated infrastructure cost (USD): 0.05
+Gemini daily calls counted: 2
+Gemini price assumption: free tier only, subject to account limits.
+SES: request count and actual charges must be checked in AWS Billing.
+This estimate excludes any unexpected charge and is not the AWS invoice.
+Budget target: under $2 total. Delete stack after each work session.

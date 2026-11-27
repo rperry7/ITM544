@@ -1,0 +1,7 @@
+ssssss............................................                       [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_infra_moto.py:3: could not import 'moto': No module named 'moto'
+SKIPPED [1] tests/test_store_moto.py:4: could not import 'moto': No module named 'moto'
+SKIPPED [5] tests/test_api_contract.py:15: Run python capture_api_evidence.py on a networked machine
+SKIPPED [1] tests/test_api_contract.py:22: Real Open-Meteo recording not yet captured
+44 passed, 8 skipped, 4 deselected in 2.91s

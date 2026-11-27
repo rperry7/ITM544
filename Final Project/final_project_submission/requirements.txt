@@ -1,0 +1,4 @@
+boto3>=1.34,<2
+pytest>=8,<10
+moto[dynamodb,ec2,elbv2,autoscaling,iam,ssm,ses]>=5,<7
+tzdata>=2025.2

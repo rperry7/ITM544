@@ -1,0 +1,20 @@
+{
+  "sample_count": 5,
+  "successful_reports": 5,
+  "success_rate_percent": 100.0,
+  "users": 1,
+  "slo_ms": 120.0,
+  "p50_ms": 165.06,
+  "p95_ms": 204.1,
+  "mean_ms": 166.2,
+  "min_ms": 117.26,
+  "max_ms": 204.1,
+  "slo_met": false,
+  "timestamp_utc": "2026-11-27T05:23:53.881357+00:00",
+  "endpoint": "http://itmo544-final-alb-1004148605.us-east-2.elb.amazonaws.com:8080/report",
+  "test_type": "cached full report POST",
+  "requests_per_user": 5,
+  "cold_warmup_ms": 680.56,
+  "definition": "end-to-end client-observed elapsed time for 200 HTML report",
+  "note": "120 ms p95 target applies to cached reports here; cold reports measured separately."
+}

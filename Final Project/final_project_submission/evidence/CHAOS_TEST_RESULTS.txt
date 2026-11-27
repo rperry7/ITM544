@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\STUDENT\Desktop\final_project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\STUDENT\Desktop\final_project
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 57 items / 54 deselected / 3 selected
+
+tests/test_chaos_live.py::test_open_meteo_outage_fallback_and_cleanup PASSED
+tests/test_chaos_live.py::test_gemini_cap_rule_based_fallback_and_restore PASSED
+tests/test_chaos_live.py::test_weather_asg_recovery_time Weather tier ASG recovery elapsed seconds: 85.4
+PASSED
+
+================= 3 passed, 54 deselected in 88.98s (0:01:28) =================
